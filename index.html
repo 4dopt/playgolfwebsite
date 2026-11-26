@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Playgolf Northwick Park | London Driving Range, Majors Course & Putt Crazy</title>
+    <meta name="description" content="Playgolf Northwick Park - 56 two-tier floodlit covered driving range bays (shelter from rain & sun shade), 9-hole Majors replica course, 18-hole Putt Crazy adventure golf, Gran Darts interactive darts, Blue Zenzer Indo-Italian fusion restaurant & Anthem Sports Bar (massive live screens) & kids parties in Harrow, London." />
+    <meta property="og:title" content="Playgolf Northwick Park | London Golf & Social Destination" />
+    <meta property="og:description" content="56 two-tier covered bays (rain & sun shade), 9-hole Majors replica course, Putt Crazy adventure golf, Blue Zenzer Indo-Italian fusion restaurant & Anthem Sports Bar & interactive kids party planner." />
+    <script>
+      (function() {
+        try {
+          var originalFetch = typeof window !== 'undefined' && window.fetch ? window.fetch.bind(window) : undefined;
+          var currentFetch = originalFetch;
+          Object.defineProperty(window, 'fetch', {
+            get: function() {
+              return currentFetch;
+            },
+            set: function(fn) {
+              currentFetch = typeof fn === 'function' ? fn : originalFetch;
+            },
+            configurable: true,
+            enumerable: true
+          });
+        } catch (e) {
+          // Fallback if defineProperty cannot be set
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+

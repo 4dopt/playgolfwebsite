@@ -1,0 +1,8 @@
+{
+  "name": "Remix Putt Crazy \u0026 Playgolf Kids Parties",
+  "description": "An interactive kids party brochure, pricing calculator, catering menu selector, and birthday slot availability checker for Putt Crazy \u0026 Playgolf Northwick Park.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
